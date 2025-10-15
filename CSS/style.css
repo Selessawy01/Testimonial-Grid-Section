@@ -1,0 +1,120 @@
+/*--------Font Import-----------*/
+@font-face {
+    font-family:'Barlow Semi Condensed';
+    src: url('../Fonts/BarlowSemiCondensed-Medium.ttf') format('truetype');
+    font-weight: 500;
+}
+@font-face {
+    font-family:'Barlow Semi Condensed';
+    src: url('../Fonts/BarlowSemiCondensed-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+}
+
+/*--------Importing reset and variables--------*/
+@import url('./reset.css');
+@import url('./variables.css');
+
+/*--------Global Styles------------------------*/
+
+body {
+    background-color: var(--clr-Grey-100);
+    font-family: var(--ff-base);
+    font-size:var(--fs-body);
+    display:flex;
+    justify-content: center;
+    align-items: center; 
+     }
+
+main {
+  width: 100%;
+  margin:4.5625rem 2.0625rem;
+ 
+}
+.testimonial {
+    display: grid;
+    gap:2rem;
+    grid-template-columns: 1fr; 
+    grid-template-areas:
+         "test1"
+         "test2"
+         "test3"
+         "test4"
+         "test5"; 
+    max-width: 19.0625rem;
+    margin-inline: auto;
+    box-sizing: border-box;    }
+
+.testimonial-card {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    color: var(--clr-White);
+    background-color: var(--clr-White); 
+    box-shadow: var(--shadow-card);}
+
+.testimonial-header {
+    display: flex;
+    align-items:flex-start;
+    gap:1rem;
+    width:100%; }
+
+img { border-radius: 50%; }
+
+.testimonial-header h2 {
+    font-size: var(--fs-body);
+    font-weight: var(--fw-medium);
+}
+.testimonial-header p {
+    font-size: 0.6875rem;
+    font-weight:var(--fw-medium);
+    line-height: 110%;
+    letter-spacing: 0px;}
+
+.testimonial-quote {
+    font-size:var(--fs-heading);
+    font-weight:var(--fw-semiBold) ;
+    line-height: 120%;
+    letter-spacing: 0px;}
+
+.testimonial-text {
+    line-height: 140%;
+    letter-spacing: 0px;
+    font-weight: var(--fw-medium); 
+    overflow-wrap: break-word; 
+    word-break: break-word;
+    }
+
+/*-----Testimonial One Styling ------*/
+.testimonial-one {background-color: var(--clr-Purple-500); grid-area: test1;}
+.testimonial-one img {border: 2px solid var(--clr-Purple-300);}
+.testimonial-one .testimonial-text,.testimonial-one .testimonial-role {color: var(--clr-Purple-50);}
+
+/*-----Testimonial Two Styling ------*/
+.testimonial-two{background-color: var(--clr-Grey-500); grid-area: test2;}
+.testimonial-two .testimonial-role {color:var(--clr-Grey-400);}
+.testimonial-two .testimonial-text { color: var(--clr-Grey-100);} 
+
+/*-----Testimonial Three Styling ------*/
+.testimonial-three {grid-area: test3;}
+.testimonial-three .testimonial-name,.testimonial-three .testimonial-quote {color:var(--clr-Grey-500);}
+.testimonial-three .testimonial-role,.testimonial-three .testimonial-text { color: var(--clr-Grey-400);} 
+
+/*-----Testimonial Four Styling ------*/
+.testimonial-four  {  background-color: var(--clr-Dark-blue);grid-area: test4;}
+.testimonial-four img {border: 2px solid var(--clr-Purple-500);}
+.testimonial-four .testimonial-quote {color : var(--clr-Grey-200);}
+.testimonial-four .testimonial-text {color : var(--clr-Grey-100);}
+
+/*-----Testimonial Five Styling ------*/
+.testimonial-five {grid-area: test5;}
+.testimonial-five .testimonial-name, .testimonial-five .testimonial-quote { color:var(--clr-Grey-500);}
+.testimonial-five .testimonial-role { color:var(--clr-Grey-200);}
+.testimonial-five .testimonial-text{color:var(--clr-Grey-400);}
+
+
+@import url('./media-tablet.css');
+@import url('./media-desktop.css');

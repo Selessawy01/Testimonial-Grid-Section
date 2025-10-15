@@ -1,0 +1,17 @@
+/*--------------- Desktop Media --------------- */
+@media (min-width:90rem)
+ {  main {
+      margin:14.375rem 8.75rem;}
+
+    .testimonial {
+        max-width :69.625rem; 
+        display: grid;
+         gap:2rem;
+         grid-template-columns: repeat(4, 1fr);
+         grid-template-rows: 288px 270px;
+         grid-template-areas:
+      "test1 test1 test2 test5"
+      "test3 test4 test4 test5";
+
+    }
+}

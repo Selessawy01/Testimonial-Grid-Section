@@ -1,0 +1,32 @@
+/*-------------System Variables--------------*/
+
+:root {
+/*--Colors--*/   
+--clr-Purple-50  : hsl(260, 100%, 95%);
+--clr-Purple-300 : hsl(264, 82%, 80%);
+--clr-Purple-500 : hsl(263, 55%, 52%);
+
+
+
+--clr-White      : hsl(0, 0%, 100%);
+--clr-Grey-100   : hsl(214, 17%, 92%);
+--clr-Grey-200   : hsl(0, 0%, 81%);
+--clr-Grey-400   : hsl(224, 10%, 45%);
+--clr-Grey-500   : hsl(217, 19%, 35%);
+--clr-Dark-blue  : hsl(219, 29%, 14%);
+--clr-Black      : hsl(0, 0%, 7%);
+
+/*--Typgraphy--*/
+--ff-base:"Barlow Semi Condensed", sans-serif;
+--fw-medium:500;
+--fw-semiBold:600;
+--fs-body:0.8125rem;
+--fs-heading:1.25rem;
+
+
+/*--Shadow--*/
+--shadow-card: 20px 20px 50px rgba(0,0,0, 0.3);
+
+
+
+}

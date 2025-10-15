@@ -1,0 +1,17 @@
+/*--------------- Tablets --------------- */
+@media (min-width: 48rem)  and (max-width: 89.999rem)
+ {    main {
+      margin:20.625rem 3.625rem;
+    }
+    .testimonial {
+         max-width :40.4375rem;
+         display: grid;
+         gap:2rem;
+         grid-template-columns: repeat(2, 1fr);
+         grid-template-rows: auto auto;
+         grid-template-areas:
+              "test1 test1"
+              "test2 test3"
+              "test4 test4" 
+              "test5  test5"; }
+}
